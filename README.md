@@ -80,15 +80,6 @@
 
 ---
 
-### 📊 GitHub Activity & Real-Time Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DeniDeveloper&show_icons=true&bg_color=27231B&title_color=D5FA00&text_color=F6F1E6&icon_color=D5FA00&border_color=687323&count_private=true&hide_rank=true" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeniDeveloper&layout=compact&bg_color=27231B&title_color=D5FA00&text_color=F6F1E6&border_color=687323&langs_count=6" width="49%" alt="Top Languages" />
-</div>
-
-<br>
-
 <div align="center">
   <sub><code>Engr. Denver Jailani Alas ("Denny") • BSCpE • Western Mindanao State University</code></sub>
 </div>
