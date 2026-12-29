@@ -33,7 +33,7 @@
 
 * 🎓 **Education:** **BS Computer Engineering** (`BSCpE`, 2022–2026), **Western Mindanao State University**.
 * 🥇 **Research:** **2026 Research Colloquium Champion** and **ICRDICCT-2026 Speaker / Author**. E-Proctor reached an **81.86% F1-score at 22 FPS** on a Raspberry Pi 5.
-* 📜 **Certifications:** **Google IT Support Professional** (Coursera, 13 credentials) and **HP LIFE Tech** (8 credentials).
+* 📜 **Certifications:** **Civil Service Eligibility (Professional Level)**, **Google IT Support Professional** (Coursera, 13 credentials) and **HP LIFE Tech** (8 credentials).
 
 ---
 
