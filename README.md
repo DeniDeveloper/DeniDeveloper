@@ -78,8 +78,3 @@
 | **Detect** | Edge AI & Vision | Quantized INT8 models running real-time inference on single-board computers. |
 | **Connect** | Network Infrastructure | Segmented MikroTik LANs, structured cabling, captive portals, and diagnostics. |
 
----
-
-<div align="center">
-  <sub><code>Engr. Denver Jailani Alas ("Denny") • BSCpE • Western Mindanao State University</code></sub>
-</div>
