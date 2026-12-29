@@ -70,17 +70,6 @@
 
 ---
 
-### 🚀 Shipped Projects
-
-| Project | Stack | What It Does |
-| :--- | :--- | :--- |
-| **[Cooksy](https://github.com/DeniDeveloper/Cooksy)** | Flutter • Dart • Gemini 2.5 Flash | AI cooking assistant: generated recipes, serving scaler, grocery checklist, Cook Mode timers. |
-| **[Caketering](https://github.com/DeniDeveloper/Final-Caketering)** | JavaScript • Railway • Google Maps | Bakeshop e-commerce with a custom cake designer, live inventory, and an admin dashboard. |
-| **E-Proctor** | YOLOv11n INT8 • OpenCV • RPi 5 | Real-time exam cheating detection on the edge. Published at ICRDICCT-2026. |
-| **Dem&Den PisoWiFi** | MikroTik • RPi 5 • AdoPiSoft | Coin-operated captive portal hotspot with VLANs and per-voucher bandwidth shaping. |
-
----
-
 ### 📌 Core Engineering Pillars
 
 | Pillar | Focus | What Gets Delivered |
