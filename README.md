@@ -4,7 +4,7 @@
 
   <br><br>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=D5FA00&center=true&vCenter=true&width=650&height=45&lines=Computer+Engineering+Graduate+(BSCpE);Full-Stack+%E2%80%A2+C%23+%2F+.NET+%E2%80%A2+Angular+%E2%80%A2+React;Flutter+Mobile+Apps+%2B+Gemini+AI+Integrations;Edge+AI+%26+Computer+Vision+(YOLOv11);MikroTik+Networking+%26+Systems+Infrastructure" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=D5FA00&center=true&vCenter=true&width=650&height=45&lines=Computer+Engineering+Graduate+(BSCpE);Full-Stack+Web+Developer+%E2%80%A2+React+%E2%80%A2+Laravel;Flutter+Mobile+Apps+%2B+Gemini+AI+Integrations;Edge+AI+%26+Computer+Vision+(YOLOv11);MikroTik+Networking+%26+Systems+Infrastructure" alt="Typing SVG" />
 
   <br>
 
